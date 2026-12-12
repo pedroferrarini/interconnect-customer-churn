@@ -27,9 +27,15 @@ O projeto utiliza quatro conjuntos de dados:
 | `internet.csv` | Serviços de internet contratados e adicionais. |
 | `phone.csv` | Informações relacionadas aos serviços de telefonia. |
 
-As tabelas foram integradas por meio da coluna `customerID`, utilizando junções do tipo `left`.
+### Base Consolidada
 
-Após a integração, foi obtido um conjunto de dados com **7.043 registros e 21 colunas**.
+Após a integração dos quatro conjuntos de dados (`contract.csv`, `personal.csv`, `internet.csv` e `phone.csv`), foi construída a base de dados consolidada da Interconnect, reunindo informações pessoais, contratuais e de utilização dos serviços em uma única estrutura.
+
+A base consolidada foi utilizada como ponto de partida para a análise exploratória dos dados (EDA) e para o desenvolvimento dos modelos de Machine Learning.
+
+Após a integração, o conjunto de dados apresentou **7.043 registros e 21 colunas**.
+
+As tabelas foram integradas por meio da coluna `customerID`, utilizando junções do tipo `left`.
 
 ### Variável-alvo
 
